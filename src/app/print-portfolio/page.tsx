@@ -2,7 +2,7 @@
 
 const PROJECTS = [
   {
-    title: "dosomething.art",
+    title: "Peculiarity Engine",
     role: "Creator / System Designer",
     year: "2026",
     summary:
@@ -12,7 +12,7 @@ const PROJECTS = [
       "Demonstrated a working feedback loop between individual action and public visibility",
     ],
     skills: "System Design, UX Architecture, Full-Stack Web Development, Real-Time Data",
-    link: "https://www.dosomething.art",
+    link: "https://www.peculiarityengine.app",
     images: [
       "/images/print-portfolio/dsa-print/dsa001.png",
       "/images/print-portfolio/dsa-print/dsa002.png",

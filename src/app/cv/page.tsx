@@ -92,12 +92,12 @@ export default function CV() {
                 desc: "Co-founded a festival and designed an alternate reality game using NFC-based leveling systems. Attendees tapped tags at workshops to progress their character, creating cross-event engagement loops. 100% solar-powered, zero-waste event.",
               },
               {
-                org: "The Spatial Network — TerraLux",
+                org: "The Futurist Network — TerraLux",
                 role: "UX Lead / Systems Designer",
                 desc: "Designed the interaction model for navigating location-based data and structuring content across spatial environments.",
               },
               {
-                org: "dosomething.art",
+                org: "Peculiarity Engine",
                 role: "Creator / System Designer",
                 desc: "Designed and built a public participation platform where users submit real-world actions to a shared feed, creating a visible feedback loop between individual behaviour and collective momentum. Self-initiated, self-built, deployed and live.",
               },

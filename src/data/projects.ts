@@ -80,7 +80,7 @@ export const projects: Project[] = [
   // ── 01 ──
   {
     id: "dosomething",
-    title: "dosomething.art",
+    title: "Peculiarity Engine",
     role: "Creator / System Designer",
     year: "2026",
     system:
@@ -91,7 +91,7 @@ export const projects: Project[] = [
       "Users browse a live feed of actions taken by others",
       "Submit their own actions through a quest creation process",
       "Remix other's quests to publish their own version",
-      "Have quests generated for them by the Perculiarity Engine",
+      "Have quests generated for them by the Peculiarity Engine",
     ],
     outcome: [
       "Deployed a functional participation system with real user submissions",
@@ -103,8 +103,8 @@ export const projects: Project[] = [
       "Built and deployed a working web application using modern tooling",
       "Integrated real-time content submission and display",
     ],
-    link: "https://www.dosomething.art",
-    media: { type: "iframe", url: "https://www.dosomething.art" },
+    link: "https://www.peculiarityengine.app",
+    media: { type: "iframe", url: "https://www.peculiarityengine.app" },
     coinImage: "/images/coins/coin-dosomething.png",
     color: "#4ECDC4",
     tier: "hero",
@@ -452,7 +452,7 @@ export const projects: Project[] = [
   // ── 07 ──
   {
     id: "spatial",
-    title: "The Spatial Network",
+    title: "The Futurist Network",
     role: "Art Director / Video Editor / UI Design",
     year: "2024–Present",
     system:
@@ -475,8 +475,8 @@ export const projects: Project[] = [
       "Liaised between creative vision and development team",
       "Researched and developed AI integration strategy",
     ],
-    link: "https://thespatialnetwork.net/",
-    media: { type: "iframe", url: "https://thespatialnetwork.net/public/interiors/9246bc85-c731-446f-8f53-da207e504c2c" },
+    link: "https://thefuturist.network/about",
+    media: { type: "iframe", url: "https://thefuturist.network/public/interiors/9246bc85-c731-446f-8f53-da207e504c2c" },
     coinImage: "/images/coins/coin-tsn.png",
     color: "#845EC2",
     tier: "hero",
