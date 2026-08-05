@@ -181,7 +181,7 @@ export default function PrintPortfolio() {
               Creative Director specialising in interactive systems that drive audience participation across digital platforms, physical activations, and immersive environments.
             </p>
             <p className="font-mono text-[9px] text-gray-400 mt-6 leading-[1.7]">
-              To view live portfolio site with interactive components and embedded videos visit: <span className="text-gray-600">www.artdept.earth</span>
+              To view live portfolio site with interactive components and embedded videos visit: <span className="text-gray-600">artdept.vercel.app</span>
             </p>
           </div>
 
@@ -195,7 +195,7 @@ export default function PrintPortfolio() {
                 </div>
                 <div>
                   <p className="font-mono text-[8px] text-gray-400 uppercase tracking-[0.2em] mb-1">Web</p>
-                  <p className="text-[12px] text-gray-800">artdept.earth</p>
+                  <p className="text-[12px] text-gray-800">artdept.vercel.app</p>
                 </div>
                 <div>
                   <p className="font-mono text-[8px] text-gray-400 uppercase tracking-[0.2em] mb-1">Year</p>
@@ -335,7 +335,7 @@ export default function PrintPortfolio() {
             {/* Footer */}
             <div className="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
               <p className="font-mono text-[7px] text-gray-300 uppercase tracking-[0.15em]">
-                Atlas Talisman — artdept.earth
+                Atlas Talisman — artdept.vercel.app
               </p>
               <p className="font-mono text-[7px] text-gray-300 uppercase tracking-[0.15em]">
                 {pi + 2}
