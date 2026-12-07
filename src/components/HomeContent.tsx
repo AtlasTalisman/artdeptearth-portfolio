@@ -108,8 +108,9 @@ export default function HomeContent({ filterTags = [] }: { filterTags?: string[]
             <button onClick={() => setContactOpen(true)} className="label-box">
               Contact
             </button>
-            <a href="/atlas-talisman-cv.pdf" download className="label-box">
-              CV ↓
+            <a href="/atlas-talisman-cv.pdf" download className="label-box whitespace-nowrap">
+              <span className="sm:hidden">CV ↓</span>
+              <span className="hidden sm:inline">CV + Portfolio ↓</span>
             </a>
           </div>
         </div>
