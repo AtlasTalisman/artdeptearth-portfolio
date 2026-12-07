@@ -225,7 +225,7 @@ export default function Arcadium() {
               Atlas Talisman — Arcadium
             </p>
             <p className="font-mono text-[10px] text-gray-400 mt-1">
-              Melbourne, Australia — 2026
+              Palmyra, Perth WA — 2026
             </p>
           </div>
           <div className="flex gap-3">

@@ -71,7 +71,7 @@ export default function ContactPanel({ isOpen, onClose }: ContactPanelProps) {
                   <span className="font-mono text-[10px] text-gray-400">M</span>
                   <div>
                     <p className="font-mono text-[11px] font-bold">
-                      Melbourne, Australia
+                      Palmyra, Perth WA
                     </p>
                     <p className="font-mono text-[9px] text-gray-400">Location</p>
                   </div>

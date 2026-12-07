@@ -134,7 +134,7 @@ export default function HomeContent({ filterTags = [] }: { filterTags?: string[]
             <p>Creative Direction</p>
             <p>+ Interactive Systems</p>
             <p>+ Experiential Design</p>
-            <p className="mt-2 text-black">→ Melbourne, AU</p>
+            <p className="mt-2 text-black">→ Palmyra, Perth WA</p>
           </div>
         </div>
 
@@ -376,7 +376,7 @@ export default function HomeContent({ filterTags = [] }: { filterTags?: string[]
               Atlas Talisman
             </p>
             <p className="font-mono text-[10px] text-gray-400 mt-1">
-              Melbourne, Australia — 2026
+              Palmyra, Perth WA — 2026
             </p>
           </div>
           <div className="flex gap-3">

@@ -52,7 +52,7 @@ export default function CV() {
             Creative Director / Interactive Systems Designer
           </p>
           <p className="mono" style={{ fontSize: "9px", color: "#888", letterSpacing: "0.05em" }}>
-            Melbourne, Australia&nbsp;&nbsp;·&nbsp;&nbsp;atlastalisman@gmail.com&nbsp;&nbsp;·&nbsp;&nbsp;+61 411 590 899&nbsp;&nbsp;·&nbsp;&nbsp;artdept.vercel.app
+            Palmyra, Perth WA&nbsp;&nbsp;·&nbsp;&nbsp;atlastalisman@gmail.com&nbsp;&nbsp;·&nbsp;&nbsp;+61 411 590 899&nbsp;&nbsp;·&nbsp;&nbsp;artdept.vercel.app
           </p>
           <p className="mono" style={{ fontSize: "9px", color: "#888", letterSpacing: "0.03em", marginTop: "2mm" }}>
             Interactive portfolio: <span style={{ fontWeight: 700, color: "#333" }}>artdept.vercel.app</span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Printable portfolio: <span style={{ fontWeight: 700, color: "#333" }}>artdept.vercel.app/print-portfolio</span>

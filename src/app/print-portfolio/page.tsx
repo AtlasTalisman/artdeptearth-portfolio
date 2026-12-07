@@ -191,7 +191,7 @@ export default function PrintPortfolio() {
               <div className="flex gap-12">
                 <div>
                   <p className="font-mono text-[8px] text-gray-400 uppercase tracking-[0.2em] mb-1">Location</p>
-                  <p className="text-[12px] text-gray-800">Melbourne, AU</p>
+                  <p className="text-[12px] text-gray-800">Palmyra, Perth WA</p>
                 </div>
                 <div>
                   <p className="font-mono text-[8px] text-gray-400 uppercase tracking-[0.2em] mb-1">Web</p>

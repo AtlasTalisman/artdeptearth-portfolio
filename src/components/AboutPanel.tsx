@@ -64,7 +64,7 @@ export default function AboutPanel({ isOpen, onClose }: AboutPanelProps) {
                   Currently building at the intersection of spatial computing,
                   AI-assisted development, and participatory design.
                 </p>
-                <p>Based in Melbourne, Australia.</p>
+                <p>Based in Palmyra, Perth WA.</p>
               </div>
 
               <div className="mt-10 pt-8 border-t border-gray-200">
