@@ -92,6 +92,11 @@ export default function CV() {
                 desc: "Co-founded a festival and designed an alternate reality game using NFC-based leveling systems. Attendees tapped tags at workshops to progress their character, creating cross-event engagement loops. 100% solar-powered, zero-waste event.",
               },
               {
+                org: "Townsville Cultural Festival",
+                role: "Creative Director — 2015 & 2016",
+                desc: "Led branding, marketing and art direction across two editions of a festival drawing around 15,000 people a year. Designed and built the festival's art maze, and ran the decorations team.",
+              },
+              {
                 org: "The Futurist Network — TerraLux",
                 role: "UX Lead / Systems Designer",
                 desc: "Designed the interaction model for navigating location-based data and structuring content across spatial environments.",
@@ -176,6 +181,12 @@ export default function CV() {
                 dates: "Aug 2016 – Aug 2017",
                 org: "Newkind Festival / Trampoline Projects",
                 desc: "Co-directed festival. ARG design, brand development, marketing, event production.",
+              },
+              {
+                title: "Creative Director",
+                dates: "2015 & 2016",
+                org: "Townsville Cultural Festival",
+                desc: "Branding, marketing and art direction across two editions, around 15,000 attendees each. Art maze design and build; ran the decorations team.",
               },
               {
                 title: "Creative Director",
